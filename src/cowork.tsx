@@ -1,0 +1,1 @@
+import React from "react";import{createRoot}from"react-dom/client";import CoworkApp from"../app/CoworkApp";createRoot(document.getElementById("root")!).render(<React.StrictMode><CoworkApp/></React.StrictMode>);

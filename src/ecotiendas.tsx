@@ -1,0 +1,1 @@
+import React from "react";import{createRoot}from"react-dom/client";import EcotiendasApp from"../app/EcotiendasApp";createRoot(document.getElementById("root")!).render(<React.StrictMode><EcotiendasApp/></React.StrictMode>);

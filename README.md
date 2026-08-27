@@ -9,6 +9,8 @@ npm install
 npm run dev
 ```
 
-## Sitio publicado
+## Sitio publicado con GitHub Pages
 
-https://estacion-360-cowork-ecotiendas.business996521.chatgpt.site
+https://escueladigitalusa-a11y.github.io/ProyectoEstaci-n360/
+
+Cada cambio en `main` vuelve a publicar automáticamente la web. No utiliza Vercel.
